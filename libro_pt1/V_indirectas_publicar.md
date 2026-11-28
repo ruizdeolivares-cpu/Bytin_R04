@@ -4,7 +4,7 @@
 
 ## Descripción
 Lo que dicen tus vecinos vs. lo que quieren decir 🙃 Hay 10 en el libro.
-Búscalo en Amazon: Pasatiempos tóxicos 👉 [ENLACE DEL LIBRO 1]
+Búscalo en Amazon: Pasatiempos tóxicos 👉 https://amzn.eu/d/0gAThuGd
 #retos #indirectas #vecinos #humor #pasatiempos
 
 ## Primer comentario (fijarlo)

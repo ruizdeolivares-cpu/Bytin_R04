@@ -6,7 +6,7 @@
 
 ## Descripción
 En la calle del Rencor, 13 alguien deja notas en el ascensor. Ocho vecinos, ocho sospechosos… y ninguno es inocente del todo. 😂
-Búscalo en Amazon: Pasatiempos tóxicos 👉 [ENLACE DEL LIBRO 1]
+Búscalo en Amazon: Pasatiempos tóxicos 👉 https://amzn.eu/d/0gAThuGd
 #retos #vecinos #humor #pasatiempos #regalosoriginales
 
 ## Primer comentario (fijarlo)

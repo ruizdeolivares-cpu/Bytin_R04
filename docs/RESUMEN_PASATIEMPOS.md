@@ -12,7 +12,7 @@
 - Calle del Rencor, 13. Notas anónimas en el espejo del ascensor; 8 pistas; nunca destripar al culpable. Guía en `libro_pt1/guia.md`, texto en `libro_pt1/texto.txt`.
 - Interior auditado SIN errores y versión fácil lista: `libro_pt1/Pasatiempos_toxicos_INTERIOR_v3_facil.pdf` (100 págs). Informe: `libro_pt1/AUDITORIA.md`.
 - Cubierta NUEVA lista: `libro_pt1/Pasatiempos_toxicos_CUBIERTA_KDP_v3.pdf` (edificio con los 9 vecinos + título con lupa). Vista previa `libro_pt1/portada_nueva_mockup.jpg`. Script `scripts/libro1_portada_nueva.py`.
-- PENDIENTE: subir interior y cubierta a KDP; enlace de Amazon del libro 1 (no lo tengo).
+- Amazon libro 1: https://amzn.eu/d/0gAThuGd (ASIN B0HPC5LP4C). Cubierta nueva subida a KDP el 28 nov (puede tardar hasta 72 h en verse).
 ### Libro 2 · «Pasatiempos tóxicos · Edición Navidad»
 - Misterio del último turrón (23:30, despensa). 6 sospechosos: abuela Paqui, suegra Mari Carmen, cuñado Toni, tía Encarna, primo Iván, perro Chispas. Culpable: no decirlo nunca. Cuñadoku = sudoku con números falsos.
 - Interior auditado SIN errores y versión fácil corregida (márgenes OK): `libro_navidad/Pasatiempos_toxicos_Navidad_INTERIOR_KDP_v2_facil.pdf`. Informe: `libro_navidad/AUDITORIA.md`.
@@ -25,7 +25,7 @@
 
 ## 4. Vídeos hechos
 - V01 Navidad «El asesinato del último turrón» (29,6 s): `libro_navidad/V01_ultimo_turron.mp4` + portada + `V01_publicar.md`. Publicado. Medir: retención seg. 1 (>50 %), visionado medio (>10 s), completos, comentarios.
-- Libro 1 «El vecino que todos tenemos» (39 s, guion de Francisco): `libro_pt1/V_vecino_que_todos_tenemos.mp4` + portada + `V_vecino_publicar.md`. Cierre ya cambiado a la portada nueva (`scripts/libro1_vecino_cierre_v2.py`). Pendiente: que Francisco revise audio (Remedios, 4.ºB, Marisa) y enlace de Amazon.
+- Libro 1 «El vecino que todos tenemos» (39 s, guion de Francisco): `libro_pt1/V_vecino_que_todos_tenemos.mp4` + portada + `V_vecino_publicar.md`. Cierre ya cambiado a la portada nueva (`scripts/libro1_vecino_cierre_v2.py`). Pendiente: que Francisco revise audio (Remedios, 4.ºB, Marisa) (enlace ya puesto).
 - Vecino CORTO (20 s, recomendado): `libro_pt1/V_vecino_20s.mp4` (`scripts/libro1_vecino_20s.py`).
 - «Cuñadoku exprés» (7,3 s, Toni + Cuñadoku n.º 1 pág. 9): `libro_navidad/V_cunadoku_expres.mp4` + portada + `V_cunadoku_expres_publicar.md` (`scripts/cunadoku_expres_build.py`). Solución: fila 4, col. 4 (6 → 3).
 - Cortos (base `scripts/cortos_lib.py`): «Traductor de indirectas» `libro_pt1/V_indirectas.mp4` (8,4 s) · «¿Quién ha roto la copa?» `libro_navidad/V_copa.mp4` (9,6 s, solución Toni) · «¿Qué cuñado eres?» `libro_navidad/V_test_cunado.mp4` (8,6 s). Cada uno con portada y _publicar.md.
