@@ -1,4 +1,4 @@
-# Vídeo del sorteo «Etiqueta al más tóxico de tu familia» (3 libros). ~8 s.
+# Vídeo del sorteo «Etiqueta al más tóxico de tu familia» (2 libros, uno de cada). ~8 s.
 import sys; sys.path.insert(0,'scripts'); from cortos_lib import *
 S=sys.argv[1]; k=K(S); B=S+'/cortos/'
 T1,T2=1.3,5.6; DUR=8.0
@@ -12,7 +12,7 @@ def frame(t):
     if t<T1:
         z=1+0.07*t/T1; im=toni.resize((int(W*z),int(H*z)),Image.LANCZOS); x=(im.width-W)//2; im=im.crop((x,0,x+W,H)); d=ImageDraw.Draw(im)
         ctext(d,190,'SORTEO',k.A(150*pop(t/0.3)),PINK,9)
-        if t>0.35: ctext(d,310,'3 LIBROS GRATIS',k.A(80*pop((t-0.35)/0.3)),WHT,7)
+        if t>0.35: ctext(d,310,'2 LIBROS GRATIS',k.A(80*pop((t-0.35)/0.3)),WHT,7)
         return im
     if t<T2:
         u=t-T1; im=BG.copy(); d=ImageDraw.Draw(im)
@@ -30,13 +30,13 @@ def frame(t):
         if u>2.4: ctext(d,y+40,'Hasta el 7 de diciembre · Solo España · +18',k.P(27),BLK)
         return im
     u=t-T2; im=BG2.copy(); d=ImageDraw.Draw(im)
-    ctext(d,175,'EL GANADOR ELIGE',k.A(70*pop(u/0.3)),YEL,7)
+    ctext(d,175,'2 GANADORES',k.A(70*pop(u/0.3)),YEL,7)
     for c,cx,ang in ((c1,175,6),(c2,485,-6)):
         e=ease((u-0.1)/0.3); fr=Image.new('RGB',(c.width+12,c.height+12),BLK); fr.paste(c,(6,6))
         r=fr.rotate(ang,expand=True,resample=Image.BICUBIC,fillcolor=(0,0,0)); m=Image.new('L',fr.size,255).rotate(ang,expand=True)
         y=330+int((1-e)*500); im.paste(r,(cx-r.width//2,y),m)
     d=ImageDraw.Draw(im)
-    if u>0.4: ctext(d,905,'Pasatiempos tóxicos',k.A(56),WHT,6); ctext(d,975,'Bases en el comentario fijado',k.P(28),WHT,3)
+    if u>0.4: ctext(d,905,'UN LIBRO DE CADA',k.A(60),WHT,6); ctext(d,975,'Bases en el comentario fijado',k.P(28),WHT,3)
     return im
 render(frame,DUR,B+'sorteo_v.mp4',cover_t=0.9,cover_path='libro_navidad/V_sorteo_portada.jpg')
 sx=Sfx(DUR); sx.boom(0); sx.pop(0.35); sx.whoosh(T1-0.15); sx.boom(T1,0.5,90)
