@@ -1,4 +1,4 @@
-# SORTEO «Etiqueta al más tóxico de tu familia» · publicar
+# SORTEO «Etiqueta a quien le regalarías este libro» · publicar
 
 - Vídeo: `V_sorteo.mp4` (8 s, sin música: pon una pista navideña al 20-30 %). Portada: `V_sorteo_portada.jpg` (seg. 0,9: Toni + «SORTEO · 2 LIBROS GRATIS»).
 - Fechas propuestas: publicar el domingo 30 nov → cierre domingo 7 dic, 23:59 → ganadores el lunes 8 dic.
@@ -7,7 +7,7 @@
 ## Descripción
 🎁 SORTEO: 2 libros de Pasatiempos tóxicos, uno de cada 🎁
 1️⃣ Sígueme
-2️⃣ Etiqueta en comentarios al más tóxico de tu familia
+2️⃣ Etiqueta en comentarios a quien le regalarías este libro
 Cada etiqueta a una persona distinta = 1 participación (máx. 3). Hasta el 7 de diciembre. Solo España, +18. Bases en el comentario fijado.
 #retos #sorteo #navidad #cuñado #regalos
 

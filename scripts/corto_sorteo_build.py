@@ -1,4 +1,4 @@
-# Vídeo del sorteo «Etiqueta al más tóxico de tu familia» (2 libros, uno de cada). ~8 s.
+# Vídeo del sorteo «Etiqueta a quien le regalarías este libro» (2 libros, uno de cada). ~8 s.
 import sys; sys.path.insert(0,'scripts'); from cortos_lib import *
 S=sys.argv[1]; k=K(S); B=S+'/cortos/'
 T1,T2=1.3,5.6; DUR=8.0
@@ -7,7 +7,7 @@ c1=Image.open('libro_pt1/portada_nueva_frontal.png').convert('RGB'); c2=Image.op
 def sz(c,h): return c.resize((int(c.width*h/c.height),h),Image.LANCZOS)
 c1,c2=sz(c1,440),sz(c2,440)
 BG=dots(YEL,(245,205,0)); BG2=dots(PINK,(225,25,125))
-STEPS=[('1','SÍGUEME'),('2','ETIQUETA AL MÁS TÓXICO DE TU FAMILIA'),('3','¡YA ESTÁS DENTRO!')]
+STEPS=[('1','SÍGUEME'),('2','ETIQUETA A QUIEN LE REGALARÍAS ESTE LIBRO'),('3','¡YA ESTÁS DENTRO!')]
 def frame(t):
     if t<T1:
         z=1+0.07*t/T1; im=toni.resize((int(W*z),int(H*z)),Image.LANCZOS); x=(im.width-W)//2; im=im.crop((x,0,x+W,H)); d=ImageDraw.Draw(im)
