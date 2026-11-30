@@ -16,7 +16,7 @@
 ### Libro 2 · «Pasatiempos tóxicos · Edición Navidad»
 - Misterio del último turrón (23:30, despensa). 6 sospechosos: abuela Paqui, suegra Mari Carmen, cuñado Toni, tía Encarna, primo Iván, perro Chispas. Culpable: no decirlo nunca. Cuñadoku = sudoku con números falsos.
 - Interior auditado SIN errores y versión fácil corregida (márgenes OK): `libro_navidad/Pasatiempos_toxicos_Navidad_INTERIOR_KDP_v2_facil.pdf`. Informe: `libro_navidad/AUDITORIA.md`.
-- Amazon: https://amzn.eu/d/0gNeRQi6
+- Amazon: https://amzn.eu/d/0gNeRQi6 (ASIN B0HRJ7YTX9)
 
 ## 3. Personajes (fichas aprobadas)
 - Libro 1 / serie: `docs/libro1_reparto/` → 1.ºA Doña Remedios · 1.ºB Paco «el del taladro» · 2.ºA Vanessa · 2.ºB Don Anselmo · 3.ºA Marisa + su marido Manolo · 3.ºB Iker · 4.ºA Charo y Satanás · 4.ºB misterio. Imagen conjunta `reparto_libro1.png`. Hoja por pisos `libro_pt1/portada_referencia_pisos.png`.
@@ -43,3 +43,9 @@
 
 ## 6. Técnico
 720×1280, 30 fps, H.264 a dos pasadas (<3 MB), AAC. Texto entre y=130 y 1047, x<620. Fuentes en scratchpad: Anton, Baloo 2, Poppins, Bangers, Permanent Marker (`npm pack @fontsource/...`). Grok: imagen 9:16 en el prompt; vídeo desde imagen de inicio; sin texto generado.
+
+## 7. Fichas de Amazon (revisadas 30 nov; www.amazon.es accesible con curl)
+- Libro 1: 9,61 €, 100 págs., 7 reseñas (5,0★), A+ con 5 módulos, ranking nº269.789. Sale 3.º (patrocinado) en «pasatiempos humor».
+- Navidad: 9,61 €, 106 págs., 2 reseñas (5,0★), A+ con 5 módulos, ranking nº234.226. NO sale en las 16 primeras de «regalo cuñado libro» («DERROTA AL CUÑADO» sí, con 3 reseñas).
+- Sin «Echar un vistazo» (no aparece en el HTML). Competencia: 10-12 € y de 100 a 500 reseñas.
+- Antes hubo anuncios con muchos clics y 0 ventas (dato de Francisco).
